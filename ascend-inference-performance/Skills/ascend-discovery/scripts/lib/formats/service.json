@@ -1,0 +1,56 @@
+{
+  "case": [
+    "样本名称",
+    "用例编号",
+    "case_id",
+    "sample_id",
+    "用例"
+  ],
+  "scenario": [
+    "场景",
+    "task",
+    "scene"
+  ],
+  "workload": [
+    "输出时长(s)",
+    "负载",
+    "length",
+    "输入规模"
+  ],
+  "version": [
+    "版本",
+    "版本号",
+    "build"
+  ],
+  "seconds": [
+    "推理耗时(s)",
+    "耗时(s)",
+    "latency_s",
+    "e2e_s",
+    "http_s"
+  ],
+  "memory_mb": [
+    "峰值显存(mb)",
+    "peak_memory_mb"
+  ],
+  "basic_s": [
+    "基础目标(s)"
+  ],
+  "challenge_s": [
+    "挑战目标(s)"
+  ],
+  "status": [
+    "生成状态",
+    "状态"
+  ],
+  "phase": [
+    "测试阶段"
+  ],
+  "quality": [
+    "质量"
+  ],
+  "replicate": [
+    "复测序号",
+    "repeat_id"
+  ]
+}

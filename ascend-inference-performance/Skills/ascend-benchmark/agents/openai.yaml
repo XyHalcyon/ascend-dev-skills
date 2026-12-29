@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ascend S2 性能测试与统计分析"
+  short_description: "执行经确认的性能测试，统计请求时延、峰值显存和流式生成指标。"
+  default_prompt: "使用 $ascend-benchmark 完成性能测试与统计分析，列出数据范围和可验证的结论。"

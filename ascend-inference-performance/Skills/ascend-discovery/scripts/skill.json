@@ -1,0 +1,10 @@
+{
+  "name": "ascend-discovery",
+  "title": "环境与模型识别",
+  "usage": "discover, probe, graph, understand",
+  "summary": "识别昇腾硬件、模型结构及推理框架，核对环境与增量变化。",
+  "guide": "先核对设备标识、模型目录、框架源码及启动脚本。默认不加载历史库。未启动服务时，只说明静态路径候选。",
+  "example": "discover --mode empty --model-dir MODEL --framework vllm=SRC --soc SKU --runtime-dir FRESH_DB --output INVENTORY",
+  "id": "S1",
+  "entry": "discovery_cli"
+}

@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ascend evidence envelope v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "ascend.evidence/1"
+    },
+    "producer": {
+      "enum": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S9"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "inventory",
+        "benchmark",
+        "profile",
+        "analysis",
+        "experiment",
+        "knowledge"
+      ]
+    },
+    "measurement_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "units": {
+      "const": {
+        "seconds": "s",
+        "*_s": "s",
+        "*_ms": "ms",
+        "*_ns": "ns",
+        "share": "fraction",
+        "*_GBs": "GB/s",
+        "peaks": "TFLOP/s"
+      }
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "payload": {
+      "type": "object"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "producer": {
+          "const": "S1"
+        },
+        "kind": {
+          "const": "inventory"
+        },
+        "payload": {
+          "required": [
+            "model",
+            "knowledge",
+            "hardware"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "producer": {
+          "const": "S2"
+        },
+        "kind": {
+          "const": "benchmark"
+        },
+        "payload": {
+          "required": [
+            "versions",
+            "rows",
+            "service"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "producer": {
+          "const": "S3"
+        },
+        "kind": {
+          "const": "profile"
+        },
+        "payload": {
+          "required": [
+            "profiles",
+            "cfg",
+            "inventory"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "producer": {
+          "const": "S4"
+        },
+        "kind": {
+          "const": "analysis"
+        },
+        "payload": {
+          "required": [
+            "findings",
+            "gaps"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "producer": {
+          "const": "S5"
+        },
+        "kind": {
+          "const": "experiment"
+        },
+        "payload": {
+          "required": [
+            "status",
+            "results"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "producer": {
+          "const": "S9"
+        },
+        "kind": {
+          "const": "knowledge"
+        },
+        "payload": {
+          "required": [
+            "counts",
+            "pending"
+          ],
+          "properties": {
+            "counts": {
+              "type": "object",
+              "required": [
+                "models",
+                "hardware"
+              ],
+              "properties": {
+                "models": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "hardware": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "additionalProperties": false
+            },
+            "pending": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "revisions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "submitted": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "required": [
+    "schema",
+    "producer",
+    "kind",
+    "measurement_id",
+    "units",
+    "sources",
+    "payload",
+    "sha256"
+  ]
+}

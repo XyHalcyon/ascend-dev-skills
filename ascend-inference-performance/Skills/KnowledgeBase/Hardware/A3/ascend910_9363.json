@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "revision": "1.3.0",
+  "reviewed": "2026-12-27",
+  "category": "hardware",
+  "name": "Ascend910_9363",
+  "aliases": [
+    "910_9363"
+  ],
+  "generation": "A3",
+  "series": "Ascend910_93",
+  "platform": {
+    "AICoreSpec": {
+      "cube_freq": 1500,
+      "cube_k_size": 16,
+      "cube_m_size": 16,
+      "cube_n_size": 16,
+      "l0_a_size": 65536,
+      "l0_b_size": 65536,
+      "l0_c_size": 131072,
+      "l1_size": 524288,
+      "ub_size": 196608,
+      "ubblock_size": 32
+    },
+    "DtypeMKN": {
+      "DT_INT4": "16,64,16",
+      "DT_INT8": "16,32,16",
+      "Default": "16,16,16"
+    },
+    "SoCInfo": {
+      "ai_core_cnt": 20,
+      "ai_cpu_cnt": 6,
+      "cube_core_cnt": 20,
+      "cube_vector_combine": "split",
+      "l2_size": 176160768,
+      "memory_size": 34359738368,
+      "support_bf16": 1,
+      "vector_core_cnt": 40
+    },
+    "version": {
+      "AIC_version": "AIC-C-220",
+      "NpuArch": 2201,
+      "Short_SoC_version": "Ascend910_93",
+      "SoC_version": "Ascend910_9363"
+    }
+  },
+  "scope": "CANN logical SoC target",
+  "sources": [
+    {
+      "id": "cann",
+      "locator": "CANN 9.2.1/aarch64-linux/data/platform_config/Ascend910_9363.ini",
+      "sha256": "80e796548748dbde76fca89c046bb6e85562f45b8115357db57bb498be61e63e",
+      "fields": "platform.* 按 INI 节和键原样定位"
+    },
+    {
+      "id": "portfolio",
+      "locator": "https://www.hiascend.com/en-sg/document/detail/en/Glossary/productform/hardwaredesc_0001.html",
+      "fields": "soc_series, NPU_ARCH, soc_version"
+    },
+    {
+      "id": "hccl",
+      "locator": "https://www.hiascend.com/doc_center/source/zh/canncommercial/900/API/hcclug/hcclug_000066.html",
+      "fields": "裸机组网下每个 NPU 对应两个 Device，实例范围以现场为准",
+      "kind": "vendor"
+    }
+  ],
+  "units": {
+    "memory_size": "bytes",
+    "l2_size": "bytes",
+    "l0_a_size": "bytes",
+    "l0_b_size": "bytes",
+    "l0_c_size": "bytes",
+    "l1_size": "bytes",
+    "ub_size": "bytes",
+    "cube_freq": "CANN 原始字段，非实测时钟"
+  },
+  "reference_only": [],
+  "unknown": [
+    "per_device.peaks",
+    "per_device.bandwidth_GBs",
+    "physical_topology",
+    "interconnect_bandwidth"
+  ],
+  "analysis_limits": [
+    "核对虚拟化、逻辑设备和物理卡的映射",
+    "确认实际运行精度、时钟及可用内存",
+    "互联带宽需要实际拓扑及消息规模"
+  ],
+  "performance": {
+    "schema": 1,
+    "metrics": [],
+    "mapping": {
+      "key": [
+        "npu_id",
+        "chip_id"
+      ],
+      "logical": "chip_logic_id",
+      "source": "npu-smi info -m",
+      "allow_scaling": false,
+      "device_basis": "single_die",
+      "source_id": "hccl",
+      "bare_metal_devices_per_npu": 2
+    },
+    "missing_reference": [
+      "FP16",
+      "BF16",
+      "HBM"
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "revision": "1.3.0",
+  "reviewed": "2026-12-27",
+  "category": "hardware",
+  "name": "Ascend910B2",
+  "aliases": [
+    "910B2"
+  ],
+  "generation": "A2",
+  "series": "Ascend910B",
+  "platform": {
+    "AICoreSpec": {
+      "cube_freq": 1800,
+      "cube_k_size": 16,
+      "cube_m_size": 16,
+      "cube_n_size": 16,
+      "l0_a_size": 65536,
+      "l0_b_size": 65536,
+      "l0_c_size": 131072,
+      "l1_size": 524288,
+      "ub_size": 196608,
+      "ubblock_size": 32
+    },
+    "DtypeMKN": {
+      "DT_INT4": "16,64,16",
+      "DT_INT8": "16,32,16",
+      "Default": "16,16,16"
+    },
+    "SoCInfo": {
+      "ai_core_cnt": 24,
+      "ai_cpu_cnt": 6,
+      "cube_core_cnt": 24,
+      "cube_vector_combine": "split",
+      "l2_size": 201326592,
+      "memory_size": 68719476736,
+      "support_bf16": 1,
+      "vector_core_cnt": 48
+    },
+    "version": {
+      "AIC_version": "AIC-C-220",
+      "NpuArch": 2201,
+      "Short_SoC_version": "Ascend910B",
+      "SoC_version": "Ascend910B2"
+    }
+  },
+  "scope": "CANN logical SoC target",
+  "sources": [
+    {
+      "id": "cann",
+      "locator": "CANN 9.2.1/aarch64-linux/data/platform_config/Ascend910B2.ini",
+      "sha256": "307315c7d531f2ed86549a095d525592a641f4e81c2d3404541f6400e9d2471e",
+      "fields": "platform.* 按 INI 节和键原样定位"
+    },
+    {
+      "id": "portfolio",
+      "locator": "https://www.hiascend.com/en-sg/document/detail/en/Glossary/productform/hardwaredesc_0001.html",
+      "fields": "soc_series, NPU_ARCH, soc_version"
+    },
+    {
+      "id": "cloud",
+      "locator": "https://www.ctyun.cn/document/10029787/10349596",
+      "fields": "PAK3 产品规格，不替代本机同精度芯片参数"
+    },
+    {
+      "id": "roofline-method",
+      "locator": "roofline/SKILL.md §1 (58–72), §3.1 (126–128)",
+      "sha256": "7fe8307c872b518b5efa6ce83aaacdeb1cc9278435a2cb2fb7e530ff828039f0",
+      "fields": "用于工程敏感性分析的口径示例。非本机实测或厂商核定值。"
+    },
+    {
+      "id": "mfu",
+      "locator": "https://github.com/ascend-ai-coding/awesome-ascend-skills/blob/main/external/mindstudio/op-mfu-calculator/SKILL.md",
+      "fields": "常见芯片理论峰值，半精度近似参考",
+      "kind": "engineering"
+    },
+    {
+      "id": "cset",
+      "locator": "https://cset.georgetown.edu/publication/pushing-the-limits-huaweis-ai-chip-tests-u-s-export-controls/",
+      "fields": "注释中的单芯片 HBM 带宽估计，仅限所列配置",
+      "kind": "engineering"
+    }
+  ],
+  "units": {
+    "memory_size": "bytes",
+    "l2_size": "bytes",
+    "l0_a_size": "bytes",
+    "l0_b_size": "bytes",
+    "l0_c_size": "bytes",
+    "l1_size": "bytes",
+    "ub_size": "bytes",
+    "cube_freq": "CANN 原始字段，非实测时钟"
+  },
+  "reference_only": [
+    {
+      "source": "cloud",
+      "metric": "FP16 TFLOPS",
+      "value": 376,
+      "scope": "天翼云 PAK3 服务规格",
+      "usable_as_device_peak": false
+    },
+    {
+      "sku": "Ascend910B2",
+      "source_id": "roofline-method",
+      "scope": "engineering_scenario",
+      "peaks": {
+        "BF16": 376,
+        "FP16": 376,
+        "FP32": 99,
+        "INT8": 752
+      },
+      "bandwidth_GBs": 1600,
+      "usable_as_device_peak": false,
+      "peak_units": {
+        "BF16": "TFLOPS",
+        "FP16": "TFLOPS",
+        "FP32": "TFLOPS",
+        "INT8": "TOPS"
+      }
+    }
+  ],
+  "unknown": [
+    "per_device.peaks",
+    "per_device.bandwidth_GBs",
+    "physical_topology",
+    "interconnect_bandwidth"
+  ],
+  "analysis_limits": [
+    "核对虚拟化、逻辑设备和物理卡的映射",
+    "确认实际运行精度、时钟及可用内存",
+    "互联带宽需要实际拓扑及消息规模"
+  ],
+  "performance": {
+    "schema": 1,
+    "metrics": [
+      {
+        "metric": "BF16",
+        "value": 376,
+        "unit": "TFLOPS",
+        "operation": "dense_matrix",
+        "level": "engineering_reference",
+        "scope": "per_device",
+        "sku": "Ascend910B2",
+        "source_id": "roofline-method",
+        "verified": false
+      },
+      {
+        "metric": "FP16",
+        "value": 376,
+        "unit": "TFLOPS",
+        "operation": "dense_matrix",
+        "level": "engineering_reference",
+        "scope": "per_device",
+        "sku": "Ascend910B2",
+        "source_id": "roofline-method",
+        "verified": false
+      },
+      {
+        "metric": "FP32",
+        "value": 99,
+        "unit": "TFLOPS",
+        "operation": "dense_matrix",
+        "level": "engineering_reference",
+        "scope": "per_device",
+        "sku": "Ascend910B2",
+        "source_id": "roofline-method",
+        "verified": false
+      },
+      {
+        "metric": "INT8",
+        "value": 752,
+        "unit": "TOPS",
+        "operation": "dense_matrix",
+        "level": "engineering_reference",
+        "scope": "per_device",
+        "sku": "Ascend910B2",
+        "source_id": "roofline-method",
+        "verified": false
+      },
+      {
+        "metric": "HBM",
+        "value": 1600,
+        "unit": "GB/s",
+        "operation": "memory",
+        "level": "engineering_reference",
+        "scope": "per_device",
+        "sku": "Ascend910B2",
+        "source_id": "roofline-method",
+        "verified": false
+      }
+    ],
+    "guide": {
+      "source_id": "roofline-method",
+      "watermark": 0.9,
+      "example_only": {
+        "devices": 8,
+        "rank": 0
+      },
+      "pipeline_examples": [
+        "Cube MAC",
+        "MTE1",
+        "MTE2",
+        "Vector",
+        "AIV MTE2",
+        "AIV MTE3",
+        "FixPipe"
+      ],
+      "uncalibrated": [
+        "PEAK_EFF",
+        "BW_EFF"
+      ]
+    },
+    "conflicts": [
+      {
+        "metric": "HBM",
+        "source_id": "cloud",
+        "scope": "PAK3 service",
+        "value": 392,
+        "unit": "GB/s",
+        "reason": "云主机规格与工程参考带宽不同，设备范围待核实，不替代单卡规格。"
+      },
+      {
+        "metric": "BF16",
+        "value": 353.89,
+        "unit": "TFLOPS",
+        "source_id": "mfu",
+        "scope": "external MFU estimate",
+        "reason": "外部近似基准与本地 Roofline 方法口径存在差异，保留本地基准做条件测算。"
+      },
+      {
+        "metric": "FP16",
+        "value": 353.89,
+        "unit": "TFLOPS",
+        "source_id": "mfu",
+        "scope": "external MFU estimate",
+        "reason": "外部近似基准与本地 Roofline 方法口径存在差异，保留本地基准做条件测算。"
+      }
+    ],
+    "unavailable": [
+      "FP8",
+      "INT4",
+      "interconnect_bandwidth"
+    ],
+    "mapping": {
+      "key": [
+        "npu_id",
+        "chip_id"
+      ],
+      "logical": "chip_logic_id",
+      "source": "npu-smi info -m",
+      "allow_scaling": false,
+      "device_basis": "full_chip"
+    },
+    "corroboration": {
+      "HBM": "cset"
+    },
+    "missing_reference": []
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ascend S1 环境与模型识别"
+  short_description: "识别昇腾硬件、模型结构及推理框架，核对环境与增量变化。"
+  default_prompt: "使用 $ascend-discovery 完成环境与模型识别，列出数据范围和可验证的结论。"

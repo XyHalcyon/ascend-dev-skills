@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "revision": "1.0.1",
+  "reviewed": "2026-12-27",
+  "category": "models",
+  "name": "MiniMax-H3",
+  "aliases": [
+    "MiniMaxAI/MiniMax-H3"
+  ],
+  "family": "multimodal_diffusion",
+  "upstream_revision": "12253298adb81e36757eabebb81d2ba1c0cc70cc",
+  "sources": [
+    {
+      "id": "card",
+      "locator": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/12253298adb81e36757eabebb81d2ba1c0cc70cc/README.md",
+      "fields": "模型职责与标准流程，路径需由部署确认"
+    },
+    {
+      "id": "FL2VA/model_index.json",
+      "locator": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/12253298adb81e36757eabebb81d2ba1c0cc70cc/FL2VA/model_index.json",
+      "sha256": "d1113e0f123c69f79cd0de35ca1771606ebc3ec924270d257b771f96f584aa6b",
+      "fields": "facts 内同名 JSON 字段，原始参数，不代表实际部署"
+    },
+    {
+      "id": "FL2VA/transformer/config.json",
+      "locator": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/12253298adb81e36757eabebb81d2ba1c0cc70cc/FL2VA/transformer/config.json",
+      "sha256": "f619093a231fcfbcc3d035bec26c50ad864e7331a500d5c519f5045dc1e50458",
+      "fields": "facts 内同名 JSON 字段，原始参数，不代表实际部署"
+    },
+    {
+      "id": "Ref2VA/model_index.json",
+      "locator": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/12253298adb81e36757eabebb81d2ba1c0cc70cc/Ref2VA/model_index.json",
+      "sha256": "b160b13700bf08aea7fce1bc3dd0d3a49ea15036298c50082ec107f87843b90c",
+      "fields": "facts 内同名 JSON 字段，原始参数，不代表实际部署"
+    },
+    {
+      "id": "Ref2VA/transformer/config.json",
+      "locator": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/12253298adb81e36757eabebb81d2ba1c0cc70cc/Ref2VA/transformer/config.json",
+      "sha256": "f619093a231fcfbcc3d035bec26c50ad864e7331a500d5c519f5045dc1e50458",
+      "fields": "facts 内同名 JSON 字段，原始参数，不代表实际部署"
+    },
+    {
+      "id": "component_tree",
+      "locator": "https://huggingface.co/api/models/MiniMaxAI/MiniMax-H3/tree/12253298adb81e36757eabebb81d2ba1c0cc70cc?recursive=true",
+      "fields": "分区内组件配置及 Python 源码的 Git blob 对象标识，用于限定可跳过深度扫描的范围"
+    }
+  ],
+  "snapshots": [
+    {
+      "variant": "FL2VA",
+      "hashes": {
+        "model_index.json": "d1113e0f123c69f79cd0de35ca1771606ebc3ec924270d257b771f96f584aa6b",
+        "transformer/config.json": "f619093a231fcfbcc3d035bec26c50ad864e7331a500d5c519f5045dc1e50458"
+      },
+      "facts": {
+        "model_index.json": {
+          "_class_name": "MiniMaxH3Pipeline",
+          "_minimax_h3.partition": "fl2va",
+          "_minimax_h3.tasks": [
+            "t2va",
+            "fl2va"
+          ],
+          "video_vae": [
+            "diffusers",
+            "MiniMaxH3VideoVAE"
+          ],
+          "audio_vae": [
+            "diffusers",
+            "MiniMaxH3AudioVAE"
+          ],
+          "text_encoder": [
+            "transformers",
+            "MiniMaxH3Qwen3VLHFEncoder"
+          ],
+          "transformer": [
+            "diffusers",
+            "MiniMaxH3DiTModel"
+          ],
+          "processor": [
+            "transformers",
+            "Qwen3VLProcessor"
+          ]
+        },
+        "transformer/config.json": {
+          "hidden_size": 5376,
+          "num_layers": 50,
+          "num_attention_heads": 56,
+          "attention_head_dim": 128,
+          "ffn_hidden_size": 14336,
+          "patch_size": [
+            1,
+            2,
+            2
+          ],
+          "latents_dim": 24,
+          "audio_latents_dim": 32,
+          "text_dim": 5120,
+          "token_refiner_num_layers": 2
+        }
+      },
+      "derived_counts": {},
+      "count_method": "逐个统计对应配置数组。压缩数组可包含额外预测层，数组长度不能替代主干层数。",
+      "component_oids": {
+        "audio_vae/config.json": "bc2a8dc3bfe9037e1f0e82e97f309019b6a398e6",
+        "audio_vae/dac_activations.py": "234a4223d1fc7340f0dc450b7c7e286555c5065d",
+        "audio_vae/dac_alias_free_act.py": "d39ca2802eec1bd98e31cb2065c088ac6b57c2b0",
+        "audio_vae/dac_alias_free_filter.py": "ad025952f5ada1c57be051f8e6dc999267b58d36",
+        "audio_vae/dac_alias_free_resample.py": "af4b2b44891ac10d5f4a544a73a0d1a5d3342637",
+        "audio_vae/dac_attn_proj.py": "d3b9b1fcba4e8e2ab4ce323577a1f7321a9f7ab1",
+        "audio_vae/dac_audio_vae.py": "b8b8c8b3ce0f2144b46663ea560bd1904b654925",
+        "audio_vae/dac_bigvgan.py": "00d639800dbe91e91f1cef39f2642848622e47ff",
+        "audio_vae/dac_utils.py": "b1d30c34fa506c62c338a9bb7e10816e3bbc32cb",
+        "audio_vae/minimax_h3_audio_vae.py": "b03f1e5027888da226701e20c097053068e3e310",
+        "text_encoder/config.json": "29e925092dee9f14278c53e7e7d876cea8a997bc",
+        "video_vae/attention.py": "0443bd31cefe7bd5022aa7f36fbc6aced9fdd84f",
+        "video_vae/base_module.py": "b13137b8d163afea25c235beef1476039d7f6c0e",
+        "video_vae/config.json": "20f91e40ea9bc24c21a0e757715f93acf49eb841",
+        "video_vae/conv.py": "f10f5002b13bfa46c8eb9a9b4ba8d88bc891a517",
+        "video_vae/flash.py": "40b7cac47cabc3755c8c06dc620c689418cb769d",
+        "video_vae/func.py": "f142c48a932430b67d77164a6bfba3f61102ac3d",
+        "video_vae/klvae.py": "3e66f174c2c82600b6bc924ede9fb3fb068d1f3e",
+        "video_vae/minimax_h3_video_vae.py": "231d9c77a7a3dc74de007c29332cfe92e3782f7d",
+        "video_vae/norm.py": "00a96b83c6ee3f78cf75873e46d96be5d50879a6",
+        "video_vae/normalize.py": "fd4038037c22d9c7b2e375e455e975ef4c56db7b",
+        "video_vae/parallel.py": "e63b13c9b20738d4a2835e8fde4504a8145e121f",
+        "video_vae/source/config.json": "fb5105116e094aface836f5182b126bb4fbdc699",
+        "video_vae/utils.py": "89c13d28758834b1fa8a1cd69018ec00807402f6",
+        "video_vae/vae_cnn.py": "40a7917a1144162372f53328753f00e2f4c40a20",
+        "video_vae/vae_module.py": "6f2bf8d091c35eba2c4b6e92ee0038c0bfc9f137",
+        "video_vae/vae_processor.py": "0f2611987b6b0a0bfde2a3192121eede32dc9d8d",
+        "video_vae/vae_vit.py": "9021bcdd1dd2120ef5d0f7e0d0521199dbc1d3f9"
+      }
+    },
+    {
+      "variant": "Ref2VA",
+      "hashes": {
+        "model_index.json": "b160b13700bf08aea7fce1bc3dd0d3a49ea15036298c50082ec107f87843b90c",
+        "transformer/config.json": "f619093a231fcfbcc3d035bec26c50ad864e7331a500d5c519f5045dc1e50458"
+      },
+      "facts": {
+        "model_index.json": {
+          "_class_name": "MiniMaxH3Pipeline",
+          "_minimax_h3.partition": "ref2va",
+          "_minimax_h3.tasks": [
+            "ref2va"
+          ],
+          "video_vae": [
+            "diffusers",
+            "MiniMaxH3VideoVAE"
+          ],
+          "audio_vae": [
+            "diffusers",
+            "MiniMaxH3AudioVAE"
+          ],
+          "text_encoder": [
+            "transformers",
+            "MiniMaxH3Qwen3VLHFEncoder"
+          ],
+          "transformer": [
+            "diffusers",
+            "MiniMaxH3DiTModel"
+          ],
+          "processor": [
+            "transformers",
+            "Qwen3VLProcessor"
+          ]
+        },
+        "transformer/config.json": {
+          "hidden_size": 5376,
+          "num_layers": 50,
+          "num_attention_heads": 56,
+          "attention_head_dim": 128,
+          "ffn_hidden_size": 14336,
+          "patch_size": [
+            1,
+            2,
+            2
+          ],
+          "latents_dim": 24,
+          "audio_latents_dim": 32,
+          "text_dim": 5120,
+          "token_refiner_num_layers": 2
+        }
+      },
+      "derived_counts": {},
+      "count_method": "逐个统计对应配置数组。压缩数组可包含额外预测层，数组长度不能替代主干层数。",
+      "component_oids": {
+        "audio_vae/config.json": "bc2a8dc3bfe9037e1f0e82e97f309019b6a398e6",
+        "audio_vae/dac_activations.py": "234a4223d1fc7340f0dc450b7c7e286555c5065d",
+        "audio_vae/dac_alias_free_act.py": "d39ca2802eec1bd98e31cb2065c088ac6b57c2b0",
+        "audio_vae/dac_alias_free_filter.py": "ad025952f5ada1c57be051f8e6dc999267b58d36",
+        "audio_vae/dac_alias_free_resample.py": "af4b2b44891ac10d5f4a544a73a0d1a5d3342637",
+        "audio_vae/dac_attn_proj.py": "d3b9b1fcba4e8e2ab4ce323577a1f7321a9f7ab1",
+        "audio_vae/dac_audio_vae.py": "b8b8c8b3ce0f2144b46663ea560bd1904b654925",
+        "audio_vae/dac_bigvgan.py": "00d639800dbe91e91f1cef39f2642848622e47ff",
+        "audio_vae/dac_utils.py": "b1d30c34fa506c62c338a9bb7e10816e3bbc32cb",
+        "audio_vae/minimax_h3_audio_vae.py": "b03f1e5027888da226701e20c097053068e3e310",
+        "text_encoder/config.json": "29e925092dee9f14278c53e7e7d876cea8a997bc",
+        "video_vae/attention.py": "0443bd31cefe7bd5022aa7f36fbc6aced9fdd84f",
+        "video_vae/base_module.py": "b13137b8d163afea25c235beef1476039d7f6c0e",
+        "video_vae/config.json": "20f91e40ea9bc24c21a0e757715f93acf49eb841",
+        "video_vae/conv.py": "f10f5002b13bfa46c8eb9a9b4ba8d88bc891a517",
+        "video_vae/flash.py": "40b7cac47cabc3755c8c06dc620c689418cb769d",
+        "video_vae/func.py": "f142c48a932430b67d77164a6bfba3f61102ac3d",
+        "video_vae/klvae.py": "3e66f174c2c82600b6bc924ede9fb3fb068d1f3e",
+        "video_vae/minimax_h3_video_vae.py": "231d9c77a7a3dc74de007c29332cfe92e3782f7d",
+        "video_vae/norm.py": "00a96b83c6ee3f78cf75873e46d96be5d50879a6",
+        "video_vae/normalize.py": "fd4038037c22d9c7b2e375e455e975ef4c56db7b",
+        "video_vae/parallel.py": "e63b13c9b20738d4a2835e8fde4504a8145e121f",
+        "video_vae/source/config.json": "fb5105116e094aface836f5182b126bb4fbdc699",
+        "video_vae/utils.py": "89c13d28758834b1fa8a1cd69018ec00807402f6",
+        "video_vae/vae_cnn.py": "40a7917a1144162372f53328753f00e2f4c40a20",
+        "video_vae/vae_module.py": "6f2bf8d091c35eba2c4b6e92ee0038c0bfc9f137",
+        "video_vae/vae_processor.py": "0f2611987b6b0a0bfde2a3192121eede32dc9d8d",
+        "video_vae/vae_vit.py": "9021bcdd1dd2120ef5d0f7e0d0521199dbc1d3f9"
+      }
+    }
+  ],
+  "pipeline": [
+    "按任务准备文本和参考素材",
+    "条件编码与序列组织",
+    "音视频联合迭代",
+    "视频与音频解码",
+    "输出处理"
+  ],
+  "conditional_paths": [
+    "FL2VA 支持文本、首帧及首尾帧输入",
+    "Ref2VA 使用多模态参考条件",
+    "调度器调用次数与实际主干执行次数分开确认"
+  ],
+  "analysis_limits": [
+    "帧数、分辨率、音频长度与参考素材共同影响序列长度",
+    "由实际实现确认缓存和稀疏计算的触发条件，不预置步数、阈值和性能结论",
+    "部署精度、并行组和算子融合以现场配置及运行记录为准",
+    "候选计算路径不能用于直接推断硬件效率"
+  ],
+  "workload_inputs": [
+    "帧数",
+    "分辨率",
+    "音频长度",
+    "参考长度",
+    "实际主干次数"
+  ]
+}

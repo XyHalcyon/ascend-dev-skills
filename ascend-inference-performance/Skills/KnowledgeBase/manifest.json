@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "release": "1.3.0",
+  "items": [
+    {
+      "file": "Hardware/A2/ascend910b1.json",
+      "sha256": "fc9496eacc594f613f54fcbfaacb0b393b59fd8e3620c9cf33c024071b6a5c5f",
+      "name": "Ascend910B1",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A2/ascend910b2.json",
+      "sha256": "69116aa00ae2dc07659fa8ceabaa2e85ecbc2d31c4c144ce12b8e5b9f42a7640",
+      "name": "Ascend910B2",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A2/ascend910b2c.json",
+      "sha256": "30f8a34aa536d592d18709fe9078126dd47ab1ec0119d9ed7da76f482eb9fc79",
+      "name": "Ascend910B2C",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A2/ascend910b3.json",
+      "sha256": "dfe41a6298750feab37b13be50a21c8151e0cb126f79f798597f025305e56be5",
+      "name": "Ascend910B3",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A2/ascend910b4-1.json",
+      "sha256": "b0454b5ef83de4252f540abf73f6e38b8ca69a376fe8d64bea4135984a436eca",
+      "name": "Ascend910B4-1",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A2/ascend910b4.json",
+      "sha256": "e92ea8d885cd5513227070a6e2978190740969698c9cbf03a29c0dfb79486f1a",
+      "name": "Ascend910B4",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A3/ascend910_9362.json",
+      "sha256": "9af26789fb491f29f3d3deed523920e9c478e2bb04555d129f82b45b64b24b80",
+      "name": "Ascend910_9362",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A3/ascend910_9363.json",
+      "sha256": "b06c30ea4991d51b839be44008c33a9d198c04cabc6ed1ec8e406b99a2d958ea",
+      "name": "Ascend910_9363",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A3/ascend910_9372.json",
+      "sha256": "a16b5a28f3a4e255faacacd0a840ee807a4e930ddd234a209c71a5a3a18687eb",
+      "name": "Ascend910_9372",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A3/ascend910_9381.json",
+      "sha256": "2b631bd764f2112e009b6481aa83e7f318097f89ef17835f92d057f1e8caa9f9",
+      "name": "Ascend910_9381",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A3/ascend910_9382.json",
+      "sha256": "6d6f87cb0823c7df6866946658073c1ef3a69e03243f659de69c4c0c10d7876f",
+      "name": "Ascend910_9382",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A3/ascend910_9391.json",
+      "sha256": "bb27388eabde5ac0ccd6a14bd4342d17ec571ca95bb436acc2fcfac9f77a7f03",
+      "name": "Ascend910_9391",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A3/ascend910_9392.json",
+      "sha256": "bdcca3c42b957f36ec451514365a7a4358c2b5197d48aa30c8e33335587f45cf",
+      "name": "Ascend910_9392",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_950x.json",
+      "sha256": "df53fa8a86f6af72b8997c49b81ca404beb3200757b4fce185fcbf831fab2dc0",
+      "name": "Ascend950DT_950x",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_950y.json",
+      "sha256": "72bfb4ac120c0b0337584d385c28a6f51f6fcfd3de985d76ec28c3786240774d",
+      "name": "Ascend950DT_950y",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9571.json",
+      "sha256": "92741ba18de1651698ad05975a9b9c020e7823e7048ff97d0498e8dedfe1468a",
+      "name": "Ascend950DT_9571",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9572.json",
+      "sha256": "ad2b68739337038f55eb584670b7b68f77438f6fceecdbdbb205bd85bbe9b972",
+      "name": "Ascend950DT_9572",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9573.json",
+      "sha256": "ceaf0f5a3a8f9dcf3aad4020a244261ccbb9ecbd2c082f7dbd67ce45e3ac3b3f",
+      "name": "Ascend950DT_9573",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9574.json",
+      "sha256": "1f4187602978bb49f57a1494f6ed5cead44cd7ff159b8c36a9712d1da51b2eff",
+      "name": "Ascend950DT_9574",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9575.json",
+      "sha256": "428ab3a39b504c2e1964b2c896c6f2745cde69eb2067afbf70680539a54ada63",
+      "name": "Ascend950DT_9575",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9576.json",
+      "sha256": "c79f8f56544629adb9e03d5517930005cecb05aafb13bbfe935fe80267ccea0d",
+      "name": "Ascend950DT_9576",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9577.json",
+      "sha256": "2061d37b6cb03cafcc07028c2e39b893e69bfafa383dc22ae8c9707b4dda9752",
+      "name": "Ascend950DT_9577",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9578.json",
+      "sha256": "fba89593b1ce2f283fa40d506761165cc0cad6e6859891b9ba709d438d9e27b3",
+      "name": "Ascend950DT_9578",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9581.json",
+      "sha256": "7641064242991e18039560db529d0aa44d8afcd3e9543da4222d144f893d0e1f",
+      "name": "Ascend950DT_9581",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9581x.json",
+      "sha256": "30bd21dc292aa5f08d250c91933510054941c3075d92b9119a983c05db5b8737",
+      "name": "Ascend950DT_9581x",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9582.json",
+      "sha256": "eb06012a49e9dfbbe890c0128d91b6eaff49422b6a4c669b51835d1d11b7e7fd",
+      "name": "Ascend950DT_9582",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9582x.json",
+      "sha256": "c252089bcf97044c89578fabaab3a2a77400ac9281fbcbe3782f1e0d3b1b5760",
+      "name": "Ascend950DT_9582x",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9583.json",
+      "sha256": "7aaff5149bba25b1a21be0410b63f8f768c65ab92d029e0935d803381ed18b3c",
+      "name": "Ascend950DT_9583",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9584.json",
+      "sha256": "2e1916e133103ee51c1cd130ab537b317c426f666505384980b682db06a30bcf",
+      "name": "Ascend950DT_9584",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9585.json",
+      "sha256": "977d7e99abb690899013d15970a029a2260bf5fa3c59716080c73a93f59e81a3",
+      "name": "Ascend950DT_9585",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9586.json",
+      "sha256": "aa9343215d691b997fea21bc50b0bf5a6022e12a4b20946712bb9c9743b84935",
+      "name": "Ascend950DT_9586",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9587.json",
+      "sha256": "83f47ebc88ec4c4fac832d0acb17ac37e073ddc5d2eb6ab744e21705b0d4a3d2",
+      "name": "Ascend950DT_9587",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9588.json",
+      "sha256": "dc3418abd4c6e9e7f17c968a6ed955621f028abac7a9247241de5aac400df2cc",
+      "name": "Ascend950DT_9588",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9591.json",
+      "sha256": "6e6a7d30a850fcd483e1511c6bd8a97210747da773d54633e0a326762276e636",
+      "name": "Ascend950DT_9591",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9592.json",
+      "sha256": "a92988a125812ec6f79c3b1ec5c054ba9c1ff61ab99fe2eab1b03a37b20ab54a",
+      "name": "Ascend950DT_9592",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9595.json",
+      "sha256": "17346995e70a04530559a802b0e73315c6c2e38e6d440a4ffdcb7b27bba39734",
+      "name": "Ascend950DT_9595",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_9596.json",
+      "sha256": "d6a94149a8f47059df209220d6b9ee41caf65c82e7095a4626ddf2248aa2b321",
+      "name": "Ascend950DT_9596",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_95a1.json",
+      "sha256": "16f38ccbaa28b83a90d7f485105fa8c9f7d6ac6eda81d09b8721473c147bc8b5",
+      "name": "Ascend950DT_95A1",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950dt_95a2.json",
+      "sha256": "29b3a294452550c2b2365445b7569039b46a9e9479b1b74ccaf3c661d168eaf7",
+      "name": "Ascend950DT_95A2",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_950z.json",
+      "sha256": "7ccc7396ec667bdee72fb07c4286cf582ce376aa73a2812bc19fbab9e9c8d600",
+      "name": "Ascend950PR_950z",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_9579.json",
+      "sha256": "cb559309e11030ba1694944748fd186d21baf90731d7206b1db961f28573c7b2",
+      "name": "Ascend950PR_9579",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_957b.json",
+      "sha256": "8615cf14016650887c8d09f46daa359e3d57c26e08a104bfaf0b63a3cbd592a5",
+      "name": "Ascend950PR_957b",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_957bx.json",
+      "sha256": "d07ad43329e6603ca1acc24b3049658259d4a29acf88fb781195c5c1934b7db8",
+      "name": "Ascend950PR_957bx",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_957c.json",
+      "sha256": "2c3c4748c1bd08a870752bd5674416b5e543795b8ee9cefead88e6ba153797a2",
+      "name": "Ascend950PR_957c",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_957d.json",
+      "sha256": "09521233a1ffe94743528cf3c8583d3d9aa0c6ddfad07a6dda5b46e99930c887",
+      "name": "Ascend950PR_957d",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_9589.json",
+      "sha256": "7ca4b8fa2d1a8a00229d89c9e7a308caadec660e0375f16efa577c0bf9d3ff21",
+      "name": "Ascend950PR_9589",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_958b.json",
+      "sha256": "09d3fcccd6858aa6e59bade363f2748ca484fe4a1b6515a68be37e9ddf760dca",
+      "name": "Ascend950PR_958b",
+      "category": "hardware"
+    },
+    {
+      "file": "Hardware/A5/ascend950pr_9599.json",
+      "sha256": "cbf2bab37f061b17613d06a533ce63b11f46cfc68960d1a87ce800b66e172ec4",
+      "name": "Ascend950PR_9599",
+      "category": "hardware"
+    },
+    {
+      "file": "Models/DeepSeek/deepseek-v4-flash.json",
+      "sha256": "edbe1a648886db851c734c0f153181510a84f476e3b8e307c71a1f0a73d03422",
+      "name": "DeepSeek-V4-Flash",
+      "category": "models"
+    },
+    {
+      "file": "Models/DeepSeek/deepseek-v4.1-flash.json",
+      "sha256": "50780c95d5dd6dff9a76fc0edb2d5746d220f36537e021ca583706b4225a54ea",
+      "name": "DeepSeek-V4.1-Flash",
+      "category": "models"
+    },
+    {
+      "file": "Models/GLM/glm-5.3-flash.json",
+      "sha256": "cc734c2b4051a16425580a9102b1c19b029d82d2f2b2985bd0009f679623374d",
+      "name": "GLM-5.3-Flash",
+      "category": "models"
+    },
+    {
+      "file": "Models/GLM/glm-5.3.json",
+      "sha256": "9e7d0832453f98b1716b1ffdc47a661a779892058e1014df08d7f1303b4ca499",
+      "name": "GLM-5.3",
+      "category": "models"
+    },
+    {
+      "file": "Models/MiniMax/minimax-h3.json",
+      "sha256": "63cf1bd1f00dfbfdfb9fcfa3c77859b50f4f61abc2375be0aeb87e53923a1aba",
+      "name": "MiniMax-H3",
+      "category": "models"
+    }
+  ]
+}

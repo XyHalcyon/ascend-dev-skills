@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "revision": "1.3.0",
+  "reviewed": "2026-12-27",
+  "category": "hardware",
+  "name": "Ascend950DT_950y",
+  "aliases": [
+    "950DT_950y"
+  ],
+  "generation": "A5",
+  "series": "Ascend950",
+  "platform": {
+    "AICoreSpec": {
+      "cube_freq": 1650,
+      "cube_k_size": 16,
+      "cube_m_size": 16,
+      "cube_n_size": 16,
+      "l0_a_size": 65536,
+      "l0_b_size": 65536,
+      "l0_c_size": 262144,
+      "l1_size": 524288,
+      "ub_size": 253952,
+      "ubblock_size": 32
+    },
+    "DtypeMKN": {
+      "DT_FLOAT": "16,8,16",
+      "DT_FLOAT8_E4M3FN": "16,32,16",
+      "DT_INT4": "16,64,16",
+      "DT_INT8": "16,32,16",
+      "Default": "16,16,16"
+    },
+    "SoCInfo": {
+      "ai_core_cnt": 8,
+      "ai_cpu_cnt": 5,
+      "cube_core_cnt": 8,
+      "cube_vector_combine": "split",
+      "l2_size": 33554432,
+      "memory_size": 17179869184,
+      "support_bf16": 1,
+      "vector_core_cnt": 16
+    },
+    "version": {
+      "AIC_version": "AIC-C-310",
+      "NpuArch": 3510,
+      "Short_SoC_version": "Ascend950",
+      "SoC_version": "Ascend950DT_950y"
+    }
+  },
+  "scope": "CANN logical SoC target",
+  "sources": [
+    {
+      "id": "cann",
+      "locator": "CANN 9.2.1/aarch64-linux/data/platform_config/Ascend950DT_950y.ini",
+      "sha256": "e324b7802d1423b15f6dd9e8b5542663b4631d580a6f5112c7c46b5350a687cb",
+      "fields": "platform.* 按 INI 节和键原样定位"
+    },
+    {
+      "id": "portfolio",
+      "locator": "https://www.hiascend.com/en-sg/document/detail/en/Glossary/productform/hardwaredesc_0001.html",
+      "fields": "soc_series, NPU_ARCH, soc_version"
+    },
+    {
+      "id": "series",
+      "locator": "https://www.hiascend.com/developer/techArticles/20261126-10?envFlag=1",
+      "fields": "A5 系列归档标签，设备匹配仅使用完整 SoC 标识"
+    },
+    {
+      "id": "architecture",
+      "locator": "https://public-download.obs.cn-east-2.myhuaweicloud.com/ascend/%E6%98%87%E8%85%BE950%20NPU%E6%9E%B6%E6%9E%84%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf#page=13",
+      "fields": "表 3-1 和第 3 章，整芯片规格档位，未给出 CANN 后缀对应关系",
+      "kind": "vendor"
+    }
+  ],
+  "units": {
+    "memory_size": "bytes",
+    "l2_size": "bytes",
+    "l0_a_size": "bytes",
+    "l0_b_size": "bytes",
+    "l0_c_size": "bytes",
+    "l1_size": "bytes",
+    "ub_size": "bytes",
+    "cube_freq": "CANN 原始字段，非实测时钟"
+  },
+  "reference_only": [],
+  "unknown": [
+    "per_device.peaks",
+    "per_device.bandwidth_GBs",
+    "physical_topology",
+    "interconnect_bandwidth"
+  ],
+  "analysis_limits": [
+    "核对虚拟化、逻辑设备和物理卡的映射",
+    "确认实际运行精度、时钟及可用内存",
+    "互联带宽需要实际拓扑及消息规模"
+  ],
+  "performance": {
+    "schema": 1,
+    "metrics": [],
+    "mapping": {
+      "key": [
+        "npu_id",
+        "chip_id"
+      ],
+      "logical": "chip_logic_id",
+      "source": "npu-smi info -m",
+      "allow_scaling": false,
+      "device_basis": "full_soc_target",
+      "source_id": "architecture",
+      "ai_dies_per_chip": 2,
+      "io_dies_per_chip": 2
+    },
+    "vendor_spec": {
+      "source_id": "architecture",
+      "scope": "chip_family",
+      "automatic_use": false,
+      "family": "950DT",
+      "cube_cores": [
+        36,
+        32,
+        28
+      ],
+      "vector_cores": [
+        72,
+        64,
+        56
+      ],
+      "memory_GB": [
+        144,
+        96
+      ],
+      "memory_TBs": [
+        4
+      ],
+      "L2_MB": [
+        128
+      ],
+      "cube": {
+        "MXFP4": [
+          1946,
+          1730,
+          1513
+        ],
+        "FP8_HiF8_MXFP8": [
+          973,
+          865,
+          756
+        ],
+        "INT8": [
+          973,
+          865,
+          756
+        ],
+        "BF16_FP16": [
+          486,
+          432,
+          378
+        ],
+        "TF32": [
+          243,
+          216,
+          189
+        ]
+      },
+      "vector": {
+        "BF16_FP16": [
+          60,
+          54,
+          47
+        ],
+        "FP32": [
+          30,
+          27,
+          23
+        ],
+        "INT8": [
+          60,
+          54,
+          47
+        ],
+        "INT16": [
+          30,
+          27,
+          23
+        ],
+        "INT32": [
+          15,
+          13,
+          11
+        ],
+        "INT64": [
+          7,
+          6,
+          5
+        ]
+      },
+      "combined": {
+        "MXFP4": [
+          2007,
+          1784,
+          1561
+        ],
+        "FP8_HiF8_MXFP8": [
+          1034,
+          919,
+          804
+        ],
+        "INT8": [
+          1034,
+          919,
+          804
+        ],
+        "BF16_FP16": [
+          547,
+          486,
+          425
+        ],
+        "TF32": [
+          273,
+          243,
+          212
+        ]
+      },
+      "units": {
+        "floating": "TFLOPS",
+        "integer": "TOPS"
+      }
+    },
+    "missing_reference": [
+      "FP16",
+      "BF16",
+      "HBM"
+    ]
+  }
+}

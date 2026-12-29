@@ -1,0 +1,10 @@
+{
+  "name": "ascend-benchmark",
+  "title": "性能测试与统计分析",
+  "usage": "discover, plan, inspect, run, status, summary, reconcile, devices, analyze, audit",
+  "summary": "执行经确认的性能测试，统计请求时延、峰值显存和流式生成指标。",
+  "guide": "区分服务端与客户端计时。仅用正式成功样本，单例不评价稳定性。按场景、用例、负载和重复编号配对。",
+  "example": "analyze service.json BENCHMARK_OUT --measurement RUN_ID",
+  "id": "S2",
+  "entry": "benchmark_cli"
+}

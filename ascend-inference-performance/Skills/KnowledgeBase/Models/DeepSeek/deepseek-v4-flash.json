@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "revision": "1.0.1",
+  "reviewed": "2026-12-27",
+  "category": "models",
+  "name": "DeepSeek-V4-Flash",
+  "aliases": [
+    "deepseek-ai/DeepSeek-V4-Flash"
+  ],
+  "family": "autoregressive_moe",
+  "upstream_revision": "60d8d70770c6776ff598c94bb586a859a38244f1",
+  "sources": [
+    {
+      "id": "card",
+      "locator": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/README.md",
+      "fields": "模型职责与标准流程，路径需由部署确认"
+    },
+    {
+      "id": "config.json",
+      "locator": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/config.json",
+      "sha256": "b628e63398a645abc711d92207f8737dd8140f7a4ef1e0a5b3616019e0ddd818",
+      "fields": "facts 内同名 JSON 字段，原始参数，不代表实际部署"
+    }
+  ],
+  "snapshots": [
+    {
+      "variant": "standard",
+      "hashes": {
+        "config.json": "b628e63398a645abc711d92207f8737dd8140f7a4ef1e0a5b3616019e0ddd818"
+      },
+      "facts": {
+        "config.json": {
+          "model_type": "deepseek_v4",
+          "architectures": [
+            "DeepseekV4ForCausalLM"
+          ],
+          "hidden_size": 4096,
+          "num_hidden_layers": 43,
+          "num_attention_heads": 64,
+          "num_key_value_heads": 1,
+          "num_experts_per_tok": 6,
+          "n_shared_experts": 1,
+          "n_routed_experts": 256,
+          "max_position_embeddings": 1048576,
+          "moe_intermediate_size": 2048,
+          "head_dim": 512,
+          "index_topk": 512,
+          "index_n_heads": 64,
+          "index_head_dim": 128,
+          "sliding_window": 128,
+          "q_lora_rank": 1024,
+          "qk_rope_head_dim": 64,
+          "num_nextn_predict_layers": 1,
+          "vocab_size": 129280,
+          "torch_dtype": "bfloat16",
+          "expert_dtype": "fp4",
+          "hc_mult": 4,
+          "num_hash_layers": 3,
+          "quantization_config.quant_method": "fp8",
+          "quantization_config.fmt": "e4m3"
+        }
+      },
+      "derived_counts": {
+        "compress_ratios": {
+          "0": 3,
+          "4": 21,
+          "128": 20
+        }
+      },
+      "count_method": "逐个统计对应配置数组。压缩数组可包含额外预测层，数组长度不能替代主干层数。"
+    }
+  ],
+  "pipeline": [
+    "分词及请求调度",
+    "Prefill",
+    "Decode",
+    "输出处理"
+  ],
+  "conditional_paths": [
+    "滑动窗口与压缩注意力",
+    "索引选择、压缩比 4 和 128 的层分别记录",
+    "检查哈希层和路由层的专家选择",
+    "检查多 token 预测分支是否开启"
+  ],
+  "analysis_limits": [
+    "关注压缩后的有效 KV 长度和索引开销",
+    "按实际路由统计每个专家的 token，不用专家总数替代每 token 激活数",
+    "部署精度、并行组和算子融合以现场配置及运行记录为准",
+    "候选计算路径不能用于直接推断硬件效率"
+  ],
+  "workload_inputs": [
+    "有效输入长度",
+    "生成长度",
+    "批量",
+    "专家路由",
+    "缓存命中",
+    "实际预测路径"
+  ]
+}
